@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /live
+Disallow: /family
+Disallow: /devices
+Disallow: /history
+Disallow: /notifications
+Disallow: /privacy
+Disallow: /settings
+Disallow: /api/
+
+Sitemap: https://familytrack-fduxet5f.manus.space/sitemap.xml

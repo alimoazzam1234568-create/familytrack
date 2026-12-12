@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">FamilyTrack — Your circle, on your terms</title>
+  <desc id="desc">Consent-based location sharing for trusted families and friends.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1726"/>
+      <stop offset="1" stop-color="#17365e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#4d8dff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#4d8dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g opacity=".16" stroke="#8db8ff" stroke-width="1">
+    <path d="M0 130h1200M0 260h1200M0 390h1200M0 520h1200"/>
+    <path d="M120 0v630M300 0v630M480 0v630M660 0v630M840 0v630M1020 0v630"/>
+  </g>
+  <g transform="translate(94 92)">
+    <rect width="58" height="58" rx="16" fill="#4d8dff"/>
+    <path d="M16 43V31h8v12h-8Zm13 0V22h8v21h-8Zm13 0V15h8v28h-8Z" fill="#fff"/>
+  </g>
+  <text x="174" y="135" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">FamilyTrack</text>
+  <text x="94" y="300" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-3">Your circle,</text>
+  <text x="94" y="373" fill="#78b0ff" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-3">on your terms.</text>
+  <text x="97" y="438" fill="#b6c8df" font-family="Inter,Arial,sans-serif" font-size="23">Consent-based location sharing for people you trust.</text>
+  <g transform="translate(790 150)">
+    <ellipse cx="150" cy="150" rx="190" ry="105" fill="none" stroke="#6ea6ff" stroke-opacity=".28"/>
+    <ellipse cx="150" cy="150" rx="128" ry="72" fill="none" stroke="#6ea6ff" stroke-opacity=".2"/>
+    <circle cx="66" cy="210" r="16" fill="#22c7a5" stroke="#fff" stroke-width="5"/>
+    <circle cx="250" cy="94" r="16" fill="#4d8dff" stroke="#fff" stroke-width="5"/>
+    <circle cx="178" cy="270" r="16" fill="#e46bd5" stroke="#fff" stroke-width="5"/>
+  </g>
+  <text x="97" y="550" fill="#8fa8c8" font-family="monospace" font-size="16" letter-spacing="2">SHARING OFF BY DEFAULT · YOU DECIDE</text>
+</svg>
